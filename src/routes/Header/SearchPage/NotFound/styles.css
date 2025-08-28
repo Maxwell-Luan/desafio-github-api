@@ -1,0 +1,9 @@
+.dg-not-found{
+    margin-top: 50px;
+}
+
+h1{
+    font-size: 38px;
+    font-weight: 500;
+    color: var(--dg-color-font-tertiary);
+}

@@ -1,0 +1,11 @@
+.dg-header{
+    background-color: var(--dg-color-background-secundary);
+    height: 62px;
+}
+
+.dg-header h3{
+    font-size: 24px;
+    color: var(--dg-color-font-primary);
+    padding: 15px;
+    font-weight: 500;
+}

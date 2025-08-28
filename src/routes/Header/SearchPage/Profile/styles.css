@@ -1,0 +1,57 @@
+.dg-profile-content-box {
+  background-color: var(--dg-color-background-quaternary);
+  height: 334px;
+  border-radius: 16px;
+  margin-top: 40px;
+  border-radius: 4px;
+}
+
+.dg-profile-card{
+    padding: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.dg-profile-card img{
+    width: 247;
+    height: 247px;
+}
+
+.dg-profile-card-description{
+    background-color: var(--dg-color-background-primary);
+    width: 900px;
+    max-height: 247px;
+    border: 1px solid var(--dg-color-border-primary);
+    border-radius: 6px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dg-profile-card-description h3{
+    color: var(--dg-color-font-quinary);
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.dg-profile-items{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dg-profile-items div{
+    color: var(--dg-color-font-senary);
+    font-weight: 700;
+    font-size: 16px;
+    border: 1px solid var(--dg-color-border-primary);
+    border-radius: 4px;
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.dg-profile-items p{
+    font-weight: 400;
+}

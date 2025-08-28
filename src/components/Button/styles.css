@@ -1,0 +1,13 @@
+.dg-button{
+    background-color: var(--dg-color-background-secundary);
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 18px;
+}
+
+.dg-button p{
+    color: var(--dg-color-font-primary);
+    font-size: 16px;
+    margin: 0 auto;
+}
